@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>林然 | 个人网站</title>
+    <meta
+      name="description"
+      content="林然的个人网站，展示个人简介、技能、项目作品和联系方式。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a class="logo" href="#home">林然</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="切换菜单">☰</button>
+        <nav class="nav-links" id="navLinks">
+          <a href="#about">关于我</a>
+          <a href="#skills">技能</a>
+          <a href="#projects">项目</a>
+          <a href="#contact">联系</a>
+          <button id="themeToggle" class="theme-toggle" aria-label="切换明暗模式">
+            🌙
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="tag">Web 开发者 / 设计爱好者</p>
+            <h1>你好，我是林然</h1>
+            <p class="intro">
+              我专注于构建简洁、快速、体验友好的网站和应用。喜欢把复杂问题拆解成优雅的产品方案。
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">查看作品</a>
+              <a class="btn btn-secondary" href="#contact">联系我</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <h2>目前状态</h2>
+            <ul>
+              <li>📍 杭州 / 远程协作</li>
+              <li>🧠 持续学习 AI + 前端工程化</li>
+              <li>🚀 开放接收新机会与合作</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2>关于我</h2>
+          <p>
+            我有多年互联网产品与开发经验，擅长从需求分析到上线交付的完整流程。工作中注重代码质量、性能优化和可维护性，也重视团队沟通与协作。
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h2>技能栈</h2>
+          <div class="chips">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>TypeScript</span>
+            <span>React</span>
+            <span>Node.js</span>
+            <span>Git</span>
+            <span>UI/UX</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2>项目作品</h2>
+          <div class="project-grid">
+            <article class="project-card">
+              <h3>个人知识库系统</h3>
+              <p>支持标签检索、全文搜索和多端同步，帮助团队高效沉淀经验。</p>
+              <a href="#" aria-label="查看个人知识库系统项目">查看详情 →</a>
+            </article>
+            <article class="project-card">
+              <h3>电商活动页生成器</h3>
+              <p>搭建可视化活动页编辑器，将页面生产效率提升 60% 以上。</p>
+              <a href="#" aria-label="查看电商活动页生成器项目">查看详情 →</a>
+            </article>
+            <article class="project-card">
+              <h3>团队任务协作平台</h3>
+              <p>整合任务追踪、甘特图与通知流，改善跨职能团队协作体验。</p>
+              <a href="#" aria-label="查看团队任务协作平台项目">查看详情 →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="footer">
+      <div class="container">
+        <h2>联系我</h2>
+        <p>邮箱：hello@linran.dev</p>
+        <p>GitHub：github.com/linran-dev</p>
+        <p class="copyright">© <span id="year"></span> 林然. 保留所有权利。</p>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
